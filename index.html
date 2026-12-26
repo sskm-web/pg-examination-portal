@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!-- Sabang College UG IA Examination Portal GitHub index v27 | Generated 2026-12-26 17:30:40 IST -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -10,10 +9,10 @@
     <!-- iOS Web App Meta Tags for native-like full-screen if added to homescreen -->
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="UG Examination Portal">
+    <meta name="apple-mobile-web-app-title" content="Exam Portal">
     <meta name="theme-color" content="#0d6efd">
     
-    <title>UG IA Examination Portal</title>
+    <title>PG Examination Portal</title>
     
     <style>
         /* Eradicate all default browser margins, padding, and scrollbars */
@@ -22,7 +21,6 @@
             padding: 0;
             width: 100vw;
             height: 100vh;
-            height: 100dvh;
             overflow: hidden; /* Locks the parent body from scrolling */
             background-color: #f4f6f9; /* Matches your portal's background color to hide load flashes */
             overscroll-behavior-y: none; /* Prevents mobile "pull-to-refresh" bounce on the parent */
@@ -35,24 +33,6 @@
             height: 100%;
             border: none;
             display: block;
-        }
-
-        .direct-link {
-            position: fixed;
-            bottom: 25px;
-            left: 25px;
-            z-index: 10001;
-            padding: 8px 12px;
-            border: 1px solid #cbd5e1;
-            border-radius: 8px;
-            background: white;
-            color: #16478c;
-            font: 600 14px/1.4 'Segoe UI', sans-serif;
-        }
-
-        .direct-link:focus-visible {
-            outline: 2px solid #16478c;
-            outline-offset: 3px;
         }
 
         /* Styling for the Fullscreen Workaround Button */
@@ -121,7 +101,7 @@
 <body>
 
     <!-- Loading Screen Overlay -->
-    <div id="loader" role="status">
+    <div id="loader">
         <div class="spinner"></div>
         <div class="message">
             We are preparing your portal...<br>
@@ -131,17 +111,15 @@
 
     <!-- Embedded Google Apps Script Web App -->
     <iframe 
-        id="gas-frame" title="UG IA Examination Portal"
-        src="https://script.google.com/macros/s/AKfycby6PNzO0vk5dDukvUr7FObG1kdUw8IPTcgQOvavumCecasnELsZ8iY_CIub2R2lKg8dMQ/exec" 
+        id="gas-frame"
+        src="https://script.google.com/a/macros/sabangcollege.ac.in/s/AKfycbzbq5Qz2DOs0nis9M8kHqsbnt9nuu5JrkmCtnsG9YTqd0vzLoG4fDQrTDLdMfKA8a1y/exec" 
         allow="fullscreen" 
         sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox allow-forms allow-same-origin allow-downloads"
         onload="hideLoader()">
     </iframe>
 
-    <a class="direct-link" href="https://script.google.com/macros/s/AKfycby6PNzO0vk5dDukvUr7FObG1kdUw8IPTcgQOvavumCecasnELsZ8iY_CIub2R2lKg8dMQ/exec">Open portal directly</a>
-
     <!-- Fullscreen Action Button (Icon Only) -->
-    <button id="fs-btn" type="button" title="Fullscreen" aria-label="Fullscreen" style="padding: 14px; border-radius: 50%;">
+    <button id="fs-btn" title="Fullscreen" style="padding: 14px; border-radius: 50%;">
         <svg class="fs-icon" viewBox="0 0 24 24" style="width: 20px; height: 20px;">
             <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/>
         </svg>
